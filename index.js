@@ -53,3 +53,14 @@ function maxNumber(arr){
 
 maxNumber([1,5,7,3]);
 
+
+
+// ? Problem 5: Remove Duplicates from an Array
+function removeDuplicate(arr){
+    const unique = new Set(arr);
+    const result = Array(...unique);
+    console.log(result);
+}
+
+removeDuplicate([1, 2, 2, 3, 4, 4, 7, 7]);
+
