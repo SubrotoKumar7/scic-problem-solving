@@ -77,4 +77,19 @@ function sum(arr){
     console.log(total);
 }
 
-sum([1,2,3,4]);
+// sum([1,2,3,4]);
+
+
+// ? Problem 7: Find Even Numbers in an Array
+function evenNumber(arr){
+    const allNumbers = arr;
+    let evenNumber = [];
+    for(let i of allNumbers){
+        if(i % 2 === 0){
+            evenNumber.push(i);
+        }
+    }
+    console.log(evenNumber);
+}
+
+evenNumber([1,2,3,4,5,6]);
