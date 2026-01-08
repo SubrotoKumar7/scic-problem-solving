@@ -43,3 +43,13 @@ function isPalindrome(text) {
 }
 
 isPalindrome("Madam");
+
+
+// ? Problem 4: Find the Maximum Number
+function maxNumber(arr){    
+    let a = Math.max(...arr);
+    console.log(a);
+}
+
+maxNumber([1,5,7,3]);
+
