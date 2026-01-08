@@ -6,7 +6,7 @@ function reverseIt(text){
     console.log(result);
 }
 
-reverseIt("Hello World");
+// reverseIt("Hello World");
 
 
 // ? Problem 2: Count Vowels in a String
@@ -22,7 +22,7 @@ function countVowel(input){
     console.log(totalVowel);;
 }
 
-countVowel("Programming");
+// countVowel("Programming");
 
 
 // ? Problem 3: Check for Palindrome
@@ -42,7 +42,7 @@ function isPalindrome(text) {
     console.log(true);
 }
 
-isPalindrome("Madam");
+// isPalindrome("Madam");
 
 
 // ? Problem 4: Find the Maximum Number
@@ -51,7 +51,7 @@ function maxNumber(arr){
     console.log(a);
 }
 
-maxNumber([1,5,7,3]);
+// maxNumber([1,5,7,3]);
 
 
 
@@ -62,5 +62,19 @@ function removeDuplicate(arr){
     console.log(result);
 }
 
-removeDuplicate([1, 2, 2, 3, 4, 4, 7, 7]);
+// removeDuplicate([1, 2, 2, 3, 4, 4, 7, 7]);
 
+
+
+
+// ? Problem 6: Sum of All Numbers in an Array
+function sum(arr){
+    const list = arr;
+    let total = 0;
+    for(let i of list){
+        total += i;
+    }
+    console.log(total);
+}
+
+sum([1,2,3,4]);
