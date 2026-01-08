@@ -22,4 +22,24 @@ function countVowel(input){
     console.log(totalVowel);;
 }
 
-countVowel("Programming")
+countVowel("Programming");
+
+
+// ? Problem 3: Check for Palindrome
+function isPalindrome(text) {
+    const str = text.toLowerCase();
+    let left = 0;
+    let right = str.length - 1;
+
+    while (left < right) {
+        if (str[left] !== str[right]) {
+            return false;
+        }
+        left++;
+        right--;
+    }
+
+    console.log(true);
+}
+
+isPalindrome("Madam");
