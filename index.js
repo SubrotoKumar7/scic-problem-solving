@@ -122,4 +122,31 @@ function factorialNumber(num){
     console.log(result);
 }
 
-factorialNumber(4);
+// factorialNumber(4);
+
+
+
+// ? Problem 10: PingPong Challenge
+function pingPong(n){
+    let num = n || 20;
+    let numbers = [];
+    for(let i = 1; i <= num; i++){
+        if(i % 3 === 0 && i % 5 === 0){
+            numbers.push('PingPong');
+        }
+        else if(i % 3 === 0){
+            numbers.push("Ping");
+        }
+        else if(i % 5 === 0){
+            numbers.push('Pong');
+        }
+        else{
+            numbers.push(i);
+        }
+    }
+    const result = numbers.toString();
+    console.log(result);
+}
+
+
+pingPong(20);
