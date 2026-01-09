@@ -109,4 +109,17 @@ function capitalizeWord(sentence){
     console.log(result);
 }
 
-capitalizeWord("hello world");
+// capitalizeWord("hello world");
+
+
+
+// ? Problem 9: Find the Factorial of a Number
+function factorialNumber(num){
+    let result = 1;
+    for(let i = 1; i <= num; i++){
+        result *= i;
+    }
+    console.log(result);
+}
+
+factorialNumber(4);
