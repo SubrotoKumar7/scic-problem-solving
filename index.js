@@ -92,4 +92,21 @@ function evenNumber(arr){
     console.log(evenNumber);
 }
 
-evenNumber([1,2,3,4,5,6]);
+// evenNumber([1,2,3,4,5,6]);
+
+
+
+// ? Problem 8: Capitalize First Letter of Each Word
+function capitalizeWord(sentence){
+    const word = sentence.split(" ");
+    let uppercase = [];
+    for(let i of word){
+        let a = i.at(0).toUpperCase();
+        let full = a + i.slice(1);
+        uppercase.push(full);
+    }
+    const result = uppercase.join(" ");
+    console.log(result);
+}
+
+capitalizeWord("hello world");
